@@ -1,0 +1,7 @@
+{
+  "name": "MathFlow OCR",
+  "description": "A powerful tool to convert screenshots and PDFs into editable Microsoft Word documents with high-fidelity LaTeX math extraction, inspired by Mathpix.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
